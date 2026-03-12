@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://theprosy.dev/sitemap.xml

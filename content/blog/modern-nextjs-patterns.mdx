@@ -1,0 +1,196 @@
+---
+title: "Modern Next.js Patterns Every Developer Should Know"
+excerpt: "Dive deep into the App Router, Server Components, and streaming patterns that define the cutting edge of Next.js 14 development."
+date: "2024-12-01"
+category: "Web Dev"
+tags: ["Next.js", "React", "TypeScript", "App Router", "Performance"]
+readingTime: "12 min read"
+featured: true
+---
+
+# Modern Next.js Patterns Every Developer Should Know
+
+Next.js 14 with the App Router represents a fundamental shift in how we think about React applications. Server Components, Suspense boundaries, and streaming have moved from experimental to production-ready. Here's what every developer should know.
+
+## The Server Component Mental Model
+
+The biggest mindset shift in the App Router is **server-first rendering by default**. Every component in the `app/` directory is a Server Component unless you explicitly opt into the client.
+
+```tsx
+// app/blog/page.tsx — Server Component by default
+// No "use client" needed. Data fetching happens on the server.
+
+import { getBlogPosts } from "@/lib/blog";
+
+export default async function BlogPage() {
+  const posts = await getBlogPosts(); // Direct DB/API call — no loading state needed
+  
+  return (
+    <main>
+      {posts.map(post => (
+        <PostCard key={post.slug} post={post} />
+      ))}
+    </main>
+  );
+}
+```
+
+### When to Use Client Components
+
+Add `"use client"` only when you need:
+- `useState` or `useReducer`
+- `useEffect` / lifecycle side effects
+- Browser APIs (`window`, `localStorage`, etc.)
+- Event handlers that require interactivity
+
+```tsx
+"use client";
+// Client component for interactive filter tabs
+import { useState } from "react";
+
+export function FilterTabs({ categories }: { categories: string[] }) {
+  const [active, setActive] = useState("All");
+  return (
+    <div className="flex gap-2">
+      {categories.map(cat => (
+        <button
+          key={cat}
+          onClick={() => setActive(cat)}
+          className={active === cat ? "bg-brand-600" : "bg-white/5"}
+        >
+          {cat}
+        </button>
+      ))}
+    </div>
+  );
+}
+```
+
+## Parallel Data Fetching
+
+One of the biggest performance wins in the App Router is parallel data fetching without a waterfall:
+
+```tsx
+// ❌ Sequential waterfall — slow
+async function ProfilePage({ id }: { id: string }) {
+  const user = await getUser(id);       // waits for this
+  const posts = await getPosts(id);     // then this
+  const stats = await getStats(id);     // then this
+}
+
+// ✅ Parallel — all 3 fire at once
+async function ProfilePage({ id }: { id: string }) {
+  const [user, posts, stats] = await Promise.all([
+    getUser(id),
+    getPosts(id),
+    getStats(id),
+  ]);
+}
+```
+
+## Streaming with Suspense
+
+Streaming lets you progressively render your UI, sending HTML to the browser as it becomes ready:
+
+```tsx
+import { Suspense } from "react";
+
+export default function DashboardPage() {
+  return (
+    <div>
+      <h1>Dashboard</h1>
+      
+      {/* This renders immediately */}
+      <QuickStats />
+      
+      {/* This streams in after the slow query resolves */}
+      <Suspense fallback={<RecentOrdersSkeleton />}>
+        <RecentOrders />
+      </Suspense>
+    </div>
+  );
+}
+```
+
+## Route Groups and Layouts
+
+Route groups `(folder)` let you share layouts without affecting URL segments:
+
+```
+app/
+├── (marketing)/
+│   ├── layout.tsx        ← Marketing layout (Navbar + Footer)
+│   ├── page.tsx          ← /
+│   ├── about/page.tsx    ← /about
+│   └── blog/page.tsx     ← /blog
+├── (dashboard)/
+│   ├── layout.tsx        ← Dashboard layout (Sidebar)
+│   └── dashboard/        ← /dashboard
+└── api/
+    └── ...
+```
+
+## Optimistic Updates with `useOptimistic`
+
+The new `useOptimistic` hook (React 19 / Next.js 14) makes optimistic UI trivial:
+
+```tsx
+"use client";
+import { useOptimistic } from "react";
+import { likePost } from "@/app/actions";
+
+export function LikeButton({ post }: { post: Post }) {
+  const [optimisticPost, addOptimisticLike] = useOptimistic(
+    post,
+    (state, _action) => ({ ...state, likes: state.likes + 1 })
+  );
+
+  async function handleLike() {
+    addOptimisticLike(null);   // Update UI immediately
+    await likePost(post.id);   // Sync with server
+  }
+
+  return (
+    <button onClick={handleLike}>
+      ❤️ {optimisticPost.likes}
+    </button>
+  );
+}
+```
+
+## Type-Safe Route Handlers
+
+```tsx
+// app/api/posts/route.ts
+import { NextRequest, NextResponse } from "next/server";
+import { z } from "zod";
+
+const CreatePostSchema = z.object({
+  title: z.string().min(1).max(100),
+  content: z.string().min(1),
+  tags: z.array(z.string()).optional(),
+});
+
+export async function POST(request: NextRequest) {
+  const body = await request.json();
+  const result = CreatePostSchema.safeParse(body);
+  
+  if (!result.success) {
+    return NextResponse.json({ error: result.error }, { status: 400 });
+  }
+
+  const post = await createPost(result.data);
+  return NextResponse.json(post, { status: 201 });
+}
+```
+
+## Performance Checklist
+
+- [ ] Use `next/image` for all images (automatic WebP conversion, lazy loading)
+- [ ] Use `next/font` for Google Fonts (zero layout shift)
+- [ ] Keep Client Component tree as shallow as possible
+- [ ] Add Suspense boundaries around slow data
+- [ ] Use `generateStaticParams` for dynamic routes that can be pre-rendered
+- [ ] Set appropriate `revalidate` values for ISR
+
+Next.js 14 rewards developers who understand the server/client boundary. The more you lean into Server Components for data-heavy work, the faster and more scalable your apps become.

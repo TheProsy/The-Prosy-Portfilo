@@ -1,0 +1,98 @@
+﻿[2026-03-11T12:07:22.760Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[2026-03-11T12:07:22.766Z] > authorizing via signed-in user (witnesspee@gmail.com)
+[2026-03-11T12:07:22.767Z] [iam] checking project prosy-port for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[2026-03-11T12:07:22.772Z] Checked if tokens are valid: true, expires at: 1773233243866
+[2026-03-11T12:07:22.774Z] Checked if tokens are valid: true, expires at: 1773233243866
+[2026-03-11T12:07:22.779Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/prosy-port:testIamPermissions [none]
+[2026-03-11T12:07:22.781Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/prosy-port:testIamPermissions  x-goog-user-project=prosy-port
+[2026-03-11T12:07:22.782Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/prosy-port:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[2026-03-11T12:07:24.798Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/prosy-port:testIamPermissions 200
+[2026-03-11T12:07:24.800Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/prosy-port:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[2026-03-11T12:07:24.802Z] Checked if tokens are valid: true, expires at: 1773233243866
+[2026-03-11T12:07:24.802Z] Checked if tokens are valid: true, expires at: 1773233243866
+[2026-03-11T12:07:24.803Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/prosy-port [none]
+[2026-03-11T12:07:27.009Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/prosy-port 200
+[2026-03-11T12:07:27.010Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/prosy-port {"projectId":"prosy-port","projectNumber":"91138852495","displayName":"Prosy Portfolio","name":"projects/prosy-port","resources":{"hostingSite":"prosy-port"},"state":"ACTIVE","etag":"1_fb7098b8-455a-489c-a24e-468c877192c4"}
+
+   Thank you for trying our early preview of Next.js support on Firebase Hosting.
+   During the preview, support is best-effort and breaking changes can be expected. Proceed with caution.
+
+   Documentation: https://firebase.google.com/docs/hosting/frameworks/nextjs
+   File a bug: https://github.com/firebase/firebase-tools/issues/new?template=bug_report.md
+   Submit a feature request: https://github.com/firebase/firebase-tools/issues/new?template=feature_request.md
+
+   We'd love to learn from you. Express your interest in helping us shape the future of Firebase Hosting: https://goo.gle/41enW5X
+
+[2026-03-11T12:08:22.681Z] Checked if tokens are valid: true, expires at: 1773233243866
+[2026-03-11T12:08:22.682Z] Checked if tokens are valid: true, expires at: 1773233243866
+[2026-03-11T12:08:22.683Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/prosy-port/sites/prosy-port [none]
+[2026-03-11T12:08:28.299Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/prosy-port/sites/prosy-port 200
+[2026-03-11T12:08:28.299Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/prosy-port/sites/prosy-port {"name":"projects/prosy-port/sites/prosy-port","defaultUrl":"https://prosy-port.web.app","type":"DEFAULT_SITE"}
+  Γû▓ Next.js 14.2.3
+
+
+
+   Creating an optimized production build ...
+
+ Γ£ô Compiled successfully
+
+   Linting and checking validity of types ...
+
+   Collecting page data ...
+
+   Generating static pages (0/16) ...
+
+   Generating static pages (4/16) 
+
+   Generating static pages (8/16) 
+
+   Generating static pages (12/16) 
+
+ Γ£ô Generating static pages (16/16)
+
+   Finalizing page optimization ...
+
+   Collecting build traces ...
+
+
+
+Route (app)                                          Size     First Load JS
+Γöî Γùï /                                                6.24 kB         138 kB
+Γö£ Γùï /_not-found                                      871 B            88 kB
+Γö£ Γùï /about                                           5.16 kB         131 kB
+Γö£ Γùï /blog                                            3.48 kB         136 kB
+Γö£ ΓùÅ /blog/[slug]                                     2.03 kB         134 kB
+Γö£   Γö£ /blog/designing-for-emotion
+Γö£   Γö£ /blog/modern-nextjs-patterns
+Γö£   Γöö /blog/getting-started-with-prompt-engineering
+Γö£ Γùï /contact                                         3.6 kB          129 kB
+Γö£ Γùï /playground                                      2.22 kB         128 kB
+Γö£ Γùï /resume                                          3.81 kB         136 kB
+Γö£ Γùï /robots.txt                                      0 B                0 B
+Γö£ Γùï /sitemap.xml                                     0 B                0 B
+Γö£ Γùï /ui-ux                                           3.23 kB         129 kB
+Γö£ Γùï /work                                            4.05 kB         136 kB
+Γöö ╞Æ /work/[slug]                                     1.65 kB         134 kB
++ First Load JS shared by all                        87.1 kB
+  Γö£ chunks/23-868de4fcc2383b32.js                    31.5 kB
+  Γö£ chunks/fd9d1056-9bb8762900bbf9f7.js              53.6 kB
+  Γöö other shared chunks (total)                      2 kB
+
+
+
+
+Γùï  (Static)   prerendered as static content
+ΓùÅ  (SSG)      prerendered as static HTML (uses getStaticProps)
+╞Æ  (Dynamic)  server-rendered on demand
+
+
+
+Building a Cloud Function to run this application. This is needed due to:
+ ΓÇó use of fallback /blog/[slug]
+ ΓÇó non-static component /work/[slug]/page
+
+[2026-03-11T12:11:49.782Z] Checked if tokens are valid: true, expires at: 1773233243866
+[2026-03-11T12:11:49.783Z] Checked if tokens are valid: true, expires at: 1773233243866
+[2026-03-11T12:11:49.783Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/prosy-port/sites/prosy-port [none]
+[2026-03-11T12:11:51.993Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/prosy-port/sites/prosy-port 200
+[2026-03-11T12:11:51.993Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/prosy-port/sites/prosy-port {"name":"projects/prosy-port/sites/prosy-port","defaultUrl":"https://prosy-port.web.app","type":"DEFAULT_SITE"}
