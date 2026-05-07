@@ -57,7 +57,7 @@ export default function AboutStory() {
                                 <div className="absolute inset-0 opacity-20" style={{ backgroundImage: "radial-gradient(circle, #6370f5 1px, transparent 1px)", backgroundSize: "20px 20px" }} />
                                 <div className="text-center z-10 px-6">
                                     <div className="w-20 h-20 mx-auto rounded-full bg-brand-500/20 border border-brand-500/30 flex items-center justify-center mb-4">
-                                        <span className="text-3xl">☕</span>
+                                        <span className="text-3xl"></span>
                                     </div>
                                     <p className="text-slate-300 font-medium font-display text-lg">Designer & Developer</p>
                                     <p className="text-slate-500 text-sm mt-1">Based in the Digital World</p>

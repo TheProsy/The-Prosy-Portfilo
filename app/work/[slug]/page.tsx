@@ -24,7 +24,7 @@ const projects: Record<
         year: "2024",
         category: "AI",
         stack: ["Next.js", "Supabase", "OpenAI", "TypeScript", "TailwindCSS"],
-        emoji: "🤖",
+        emoji: "",
         accent: "#6370f5",
         problem:
             "Users needed a personal AI assistant that could hold context across conversations and respond to both text and voice queries — without the cold, transactional feel of typical chatbots.",
@@ -41,7 +41,7 @@ const projects: Record<
         year: "2024",
         category: "Product",
         stack: ["React", "Python", "OpenCV", "FastAPI", "TailwindCSS"],
-        emoji: "📸",
+        emoji: "",
         accent: "#34d399",
         problem:
             "Existing camera apps for developers were either too complex or too basic, with no good middle ground for prototyping computer vision workflows.",
@@ -58,7 +58,7 @@ const projects: Record<
         year: "2023",
         category: "UI/UX",
         stack: ["Figma", "Design Tokens", "Storybook", "CSS"],
-        emoji: "🎨",
+        emoji: "",
         accent: "#f59e0b",
         problem:
             "The client's product team had no shared design language, leading to visual inconsistency across 15+ product screens and 3 different developers.",
@@ -75,7 +75,7 @@ const projects: Record<
         year: "2023",
         category: "Web Dev",
         stack: ["Next.js", "Stripe", "Prisma", "TailwindCSS"],
-        emoji: "🛍️",
+        emoji: "️",
         accent: "#ec4899",
         problem:
             "Client needed a fast, SEO-optimized e-commerce storefront that could handle flash sales without performance degradation.",
@@ -92,7 +92,7 @@ const projects: Record<
         year: "2024",
         category: "AI",
         stack: ["React", "OpenAI", "Python", "FastAPI"],
-        emoji: "🧠",
+        emoji: "",
         accent: "#8b5cf6",
         problem:
             "Prompt engineers needed a structured environment for testing and iterating on prompts without context-switching between different tools.",
@@ -109,7 +109,7 @@ const projects: Record<
         year: "2023",
         category: "UI/UX",
         stack: ["Figma", "React", "Recharts", "TailwindCSS"],
-        emoji: "📊",
+        emoji: "",
         accent: "#06b6d4",
         problem:
             "A data-heavy SaaS product had an overwhelming dashboard that users described as 'confusing' and 'impossible to navigate' in user testing.",

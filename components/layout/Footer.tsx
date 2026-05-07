@@ -111,9 +111,7 @@ export default function Footer() {
                 {/* Bottom bar */}
                 <div className="mt-10 pt-6 border-t border-white/[0.04] flex flex-col sm:flex-row items-center justify-between gap-4">
                     <p className="text-xs text-slate-500 flex items-center gap-1">
-                        © {new Date().getFullYear()} TheProsy. Made with{" "}
-                        <Heart size={12} className="text-brand-400 fill-brand-400" /> and a
-                        lot of coffee.
+                        {new Date().getFullYear()} TheProsy.
                     </p>
                     <button
                         onClick={scrollToTop}

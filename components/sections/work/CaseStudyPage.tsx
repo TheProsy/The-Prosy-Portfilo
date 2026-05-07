@@ -20,10 +20,10 @@ interface CaseStudyProps {
 }
 
 const steps = [
-    { key: "problem", label: "Problem", icon: "🔍" },
-    { key: "approach", label: "Approach", icon: "🛠️" },
-    { key: "outcome", label: "Outcome", icon: "🚀" },
-    { key: "lessons", label: "Lessons", icon: "💡" },
+    { key: "problem", label: "Problem", icon: "" },
+    { key: "approach", label: "Approach", icon: "️" },
+    { key: "outcome", label: "Outcome", icon: "" },
+    { key: "lessons", label: "Lessons", icon: "" },
 ];
 
 export default function CaseStudyPage(props: CaseStudyProps) {

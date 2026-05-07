@@ -3,22 +3,22 @@
 import { motion } from "framer-motion";
 
 const tools = [
-    { name: "Next.js", icon: "⚡" },
-    { name: "React", icon: "⚛️" },
-    { name: "TypeScript", icon: "🔷" },
-    { name: "TailwindCSS", icon: "💨" },
-    { name: "Framer Motion", icon: "🎬" },
-    { name: "Three.js", icon: "🎲" },
-    { name: "Figma", icon: "🎨" },
-    { name: "Supabase", icon: "🗄️" },
-    { name: "OpenAI", icon: "🤖" },
-    { name: "Node.js", icon: "🟩" },
-    { name: "Python", icon: "🐍" },
+    { name: "Next.js", icon: "" },
+    { name: "React", icon: "️" },
+    { name: "TypeScript", icon: "" },
+    { name: "TailwindCSS", icon: "" },
+    { name: "Framer Motion", icon: "" },
+    { name: "Three.js", icon: "" },
+    { name: "Figma", icon: "" },
+    { name: "Supabase", icon: "️" },
+    { name: "OpenAI", icon: "" },
+    { name: "Node.js", icon: "" },
+    { name: "Python", icon: "" },
     { name: "Vercel", icon: "▲" },
-    { name: "Git", icon: "🔀" },
-    { name: "PostgreSQL", icon: "🐘" },
-    { name: "Adobe XD", icon: "🖌️" },
-    { name: "Midjourney", icon: "🌌" },
+    { name: "Git", icon: "" },
+    { name: "PostgreSQL", icon: "" },
+    { name: "Adobe XD", icon: "️" },
+    { name: "Midjourney", icon: "" },
 ];
 
 export default function AboutTools() {

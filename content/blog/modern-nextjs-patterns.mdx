@@ -71,14 +71,14 @@ export function FilterTabs({ categories }: { categories: string[] }) {
 One of the biggest performance wins in the App Router is parallel data fetching without a waterfall:
 
 ```tsx
-// ❌ Sequential waterfall — slow
+//  Sequential waterfall — slow
 async function ProfilePage({ id }: { id: string }) {
   const user = await getUser(id);       // waits for this
   const posts = await getPosts(id);     // then this
   const stats = await getStats(id);     // then this
 }
 
-// ✅ Parallel — all 3 fire at once
+//  Parallel — all 3 fire at once
 async function ProfilePage({ id }: { id: string }) {
   const [user, posts, stats] = await Promise.all([
     getUser(id),
@@ -152,7 +152,7 @@ export function LikeButton({ post }: { post: Post }) {
 
   return (
     <button onClick={handleLike}>
-      ❤️ {optimisticPost.likes}
+      ️ {optimisticPost.likes}
     </button>
   );
 }

@@ -16,7 +16,7 @@ const projects = [
         stack: ["React", "Firebase", "Web"],
         url: "https://ig-squad-web.web.app/",
         accent: "#6370f5",
-        emoji: "🌐",
+        emoji: "",
         year: "2024",
     },
     {
@@ -27,7 +27,7 @@ const projects = [
         stack: ["AI Studio", "Generative AI"],
         url: "https://ai.studio/apps/drive/1XWkCB2aT5-jwKS9AYpilxoGO486OYe--",
         accent: "#34d399",
-        emoji: "🧠",
+        emoji: "",
         year: "2024",
     },
     {
@@ -38,7 +38,7 @@ const projects = [
         stack: ["AI Studio", "Prompt Engineering"],
         url: "https://ai.studio/apps/b21a559f-f86f-481f-83d9-bbbc2f091feb",
         accent: "#f59e0b",
-        emoji: "🤖",
+        emoji: "",
         year: "2024",
     },
     {
@@ -49,7 +49,7 @@ const projects = [
         stack: ["AI Studio", "LLM"],
         url: "https://ai.studio/apps/402fc892-7cdb-45e1-8d6c-515913ad3712",
         accent: "#ec4899",
-        emoji: "⚙️",
+        emoji: "️",
         year: "2024",
     },
     {
@@ -60,7 +60,7 @@ const projects = [
         stack: ["Figma", "UI Design", "Prototyping"],
         url: "https://jolly-wad-92895886.figma.site/",
         accent: "#8b5cf6",
-        emoji: "🎨",
+        emoji: "",
         year: "2024",
     },
     {
@@ -71,7 +71,7 @@ const projects = [
         stack: ["Next.js", "Netlify", "React"],
         url: "https://inspiring-biscochitos-6933b1.netlify.app",
         accent: "#06b6d4",
-        emoji: "🚀",
+        emoji: "",
         year: "2024",
     },
     {
@@ -82,7 +82,7 @@ const projects = [
         stack: ["React", "v0", "TailwindCSS"],
         url: "https://v0-pt-ac-game-26.vercel.app/",
         accent: "#10b981",
-        emoji: "🎮",
+        emoji: "",
         year: "2024",
     },
     {
@@ -93,7 +93,7 @@ const projects = [
         stack: ["React", "v0", "Vercel"],
         url: "https://v0-offline-birthday-countdown-app.vercel.app/",
         accent: "#f43f5e",
-        emoji: "🎂",
+        emoji: "",
         year: "2024",
     },
     {
@@ -104,7 +104,7 @@ const projects = [
         stack: ["React", "UI/UX", "TailwindCSS"],
         url: "https://v0-witness-pen-design.vercel.app/",
         accent: "#64748b",
-        emoji: "🖋️",
+        emoji: "️",
         year: "2024",
     },
     {
@@ -115,7 +115,7 @@ const projects = [
         stack: ["React", "v0", "TailwindCSS"],
         url: "https://v0-developer-portfolio-website-eight-jade.vercel.app/",
         accent: "#0ea5e9",
-        emoji: "💻",
+        emoji: "",
         year: "2024",
     },
 ];

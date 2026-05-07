@@ -14,7 +14,7 @@ const projects = [
         stack: ["React", "Firebase", "Web"],
         url: "https://ig-squad-web.web.app/",
         accent: "#6370f5",
-        emoji: "🌐",
+        emoji: "",
     },
     {
         title: "AI Studio Drive App",
@@ -25,7 +25,7 @@ const projects = [
         stack: ["AI Studio", "Generative AI"],
         url: "https://ai.studio/apps/drive/1XWkCB2aT5-jwKS9AYpilxoGO486OYe--",
         accent: "#34d399",
-        emoji: "🧠",
+        emoji: "",
     },
     {
         title: "Jolly Wad Prototype",
@@ -36,7 +36,7 @@ const projects = [
         stack: ["Figma", "UI Design", "Prototyping"],
         url: "https://jolly-wad-92895886.figma.site/",
         accent: "#8b5cf6",
-        emoji: "🎨",
+        emoji: "",
     },
 ];
 
